@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import "./App.css";
-
+//a comment to confirm deployment
 const API =  "https://krikbuzz-live-api-efo0.onrender.com";
 
 function App() {
