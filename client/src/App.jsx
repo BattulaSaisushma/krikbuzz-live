@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import "./App.css";
 
-const API = "http://localhost:5000";
+const API =  "https://krikbuzz-live-api-efo0.onrender.com";
 
 function App() {
   const [token, setToken] = useState(localStorage.getItem("token") || "");
@@ -211,9 +211,8 @@ useEffect(() => {
     const since = lastSeqRef.current;
 
     ws = new WebSocket(
-      `ws://localhost:5000/ws?matchId=${selectedMatch.id}&since=${since}`
-    );
-
+  `wss://krikbuzz-live-api-efo0.onrender.com/ws?matchId=${selectedMatch.id}&since=${since}`
+);
     ws.onopen = () => {
       setConnectionStatus("Live");
       reconnectDelay = 1000;
