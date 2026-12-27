@@ -111,3 +111,22 @@ To build a responsive, real-time cricket experience that combines live match upd
 ---
 
 **Built as an individual full-stack development project.**
+## 📸 Project Screenshots
+
+### 1. Home – Live Cricket Score
+![Home Page](home-page.png)
+
+### 2.Recent deliveries
+![Recent deliveries](recent-deliveries.png)
+### 3. Predictions
+![Predictions](predictions.png)
+
+### 4. Leaderboard
+![Leaderboard](leaderboard.png)
+
+### 5. Fan Chat
+![Fan Chat](fan-chat.png)
+
+### 6. AI Assistant
+![AI Assistant](Ask-ai.png)
+
